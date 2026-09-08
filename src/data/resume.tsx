@@ -113,7 +113,7 @@ export const DATA = {
       location: "Remoto",
       title: "Consultor externo de Performance Marketing",
       logoUrl: "/Websell-logo.webp",
-      start: "Julio 2026",
+      start: "Junio 2026",
       end: "Actualmente",
       description:
         "Asesoría a la agencia y a sus cuentas en estrategia de paid media y analítica de rendimiento, dando continuidad a la relación tras el cierre de la etapa presencial.",
