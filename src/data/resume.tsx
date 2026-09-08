@@ -28,6 +28,8 @@ export const DATA = {
     "SEO",
     "WordPress",
     "Elementor",
+    "Webflow",
+    "Stripe",
     "Lovable",
     "Canva",
     "MikroTik",
@@ -104,6 +106,30 @@ export const DATA = {
   },
 
   work: [
+    {
+      company: "The Websell",
+      href: "#",
+      badges: [],
+      location: "Remoto",
+      title: "Consultor externo de Performance Marketing",
+      logoUrl: "/Websell-logo.webp",
+      start: "Julio 2026",
+      end: "Actualmente",
+      description:
+        "Asesoría a la agencia y a sus cuentas en estrategia de paid media y analítica de rendimiento, dando continuidad a la relación tras el cierre de la etapa presencial.",
+    },
+    {
+      company: "Latam Business School",
+      href: "#",
+      badges: [],
+      location: "Remoto",
+      title: "Paid Media Specialist",
+      logoUrl: "",
+      start: "Mayo 2026",
+      end: "Septiembre 2026",
+      description:
+        "Planificación, ejecución y optimización de campañas de paid media orientadas a captación y crecimiento. Auditoría del flujo completo del CRM identificando los puntos de fricción del recorrido del lead, y de la integración de herramientas de IA en la atención de nuevos leads. Estandarización de las plantillas de WhatsApp del equipo comercial para acelerar el primer contacto. Auditorías de contenido orgánico y de la competencia para detectar brechas de posicionamiento, con entrega de la guía de contenido al equipo de diseño.",
+    },
     {
       company: "Cohen & Aguirre Lobby Solutions",
       href: "#",
