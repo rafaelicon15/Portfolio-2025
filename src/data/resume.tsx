@@ -362,15 +362,27 @@ export const DATA = {
       location: "Binance Academy",
       description: "",
       image: "/binance-logo.webp",
-      links: [],
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1dxEYlpRInDlhC8jzv-JVaV7rSDsY-nMm/view?usp=sharing",
+        },
+      ],
     },
     {
       title: "Networking Basics",
       dates: "",
-      location: "Cisco",
+      location: "Cisco Networking Academy",
       description: "",
       image: "/cisco-logo.webp",
-      links: [],
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1XGNGRiQeR4x7uyX8db0i8i8W2y-R9Vd0/view?usp=sharing",
+        },
+      ],
     },
     {
       title: "Meta Ads Avanzado",
