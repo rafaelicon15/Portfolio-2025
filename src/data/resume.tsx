@@ -305,7 +305,7 @@ export const DATA = {
       dates: "",
       location: "Binance Academy",
       description: "",
-      image: "",
+      image: "/binance-logo.webp",
       links: [],
     },
     {
@@ -313,7 +313,7 @@ export const DATA = {
       dates: "",
       location: "Cisco",
       description: "",
-      image: "",
+      image: "/cisco-logo.webp",
       links: [],
     },
     {
@@ -322,7 +322,7 @@ export const DATA = {
       location: "Platzi",
       description:
         "",
-      image:"https://static.platzi.com/media/blog/unnamed-8089fc33-6322-4bd3-85de-1da032257d4b.png",
+      image:"/platzi-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -337,7 +337,7 @@ export const DATA = {
       location: "Platzi",
       description:
         "",
-      image:"https://static.platzi.com/media/blog/unnamed-8089fc33-6322-4bd3-85de-1da032257d4b.png",
+      image:"/platzi-logo.webp",
       links: [{
           title: "Certificado",
           icon: <Icons.googleDrive className="h-4 w-4" />,
@@ -352,7 +352,7 @@ export const DATA = {
       description:
         "",
       icon: "public",
-      image:"https://static.platzi.com/media/blog/unnamed-8089fc33-6322-4bd3-85de-1da032257d4b.png",
+      image:"/platzi-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -367,7 +367,7 @@ export const DATA = {
       location: "Platzi",
       description:
         "",
-      image:"https://static.platzi.com/media/blog/unnamed-8089fc33-6322-4bd3-85de-1da032257d4b.png",
+      image:"/platzi-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -382,7 +382,7 @@ export const DATA = {
       location: "Platzi",
       description:
         "",
-      image:"https://static.platzi.com/media/blog/unnamed-8089fc33-6322-4bd3-85de-1da032257d4b.png",
+      image:"/platzi-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -397,7 +397,7 @@ export const DATA = {
       location: "Claseflix",
       description:
         "",
-      image:"https://media.licdn.com/dms/image/v2/D4E0BAQHMo5UVsRrtGg/company-logo_200_200/B4EZV7t7aPHgAI-/0/1741537392585/claseflixio_logo?e=2147483647&v=beta&t=2rB85GjDfU6efJPONY8fzLdMcZyoclZdeUbiWBJVlQQ",
+      image:"/claseflix-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -412,8 +412,7 @@ export const DATA = {
       location: "Cisco Networking Academy",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/D560BAQFYnR_Zrm87Dg/company-logo_200_200/B56ZnMyVr4HUAI-/0/1760077372453/cisco_logo?e=2147483647&v=beta&t=wMRlDk1RRcz8v2MnLi-WNQ-07NQIVXIdK096CqgMa14",
+      image:"/cisco-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -428,8 +427,7 @@ export const DATA = {
       location: "Cisco Networking Academy",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/D560BAQFYnR_Zrm87Dg/company-logo_200_200/B56ZnMyVr4HUAI-/0/1760077372453/cisco_logo?e=2147483647&v=beta&t=wMRlDk1RRcz8v2MnLi-WNQ-07NQIVXIdK096CqgMa14",
+      image:"/cisco-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -444,8 +442,7 @@ export const DATA = {
       location: "Netzun",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4E0BAQE2P_CarqIv-Q/company-logo_200_200/company-logo_200_200/0/1630596657432/netzun_plus_logo?e=2147483647&v=beta&t=u5h9HbsUwJoTMNeCkz8DMT1lT2EVMcRcY1uvAqdAm2M",
+      image:"/netzun-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -475,8 +472,7 @@ export const DATA = {
       location: "Google Actívate",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4D0BAQHiNSL4Or29cg/company-logo_200_200/company-logo_200_200/0/1631311446380?e=2147483647&v=beta&t=fnMgfquTmN5LLPDz_pQ3ABlHsrgISwU9CQS35ol7QpE",
+      image:"/google-logo.webp",
       links: [
         {
           title: "certificado",
@@ -490,8 +486,7 @@ export const DATA = {
       dates: "",
       location: "Zakidata",
       description: "",
-      image:
-        "https://media.licdn.com/dms/image/v2/D4E0BAQE-8suGWJYRvA/company-logo_200_200/company-logo_200_200/0/1697771145127?e=2147483647&v=beta&t=JW9dtMp_AHlLULG2TdRyxJBjWiqVazqPon7uj5Pv-UQ",
+      image:"/zakidata-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -505,8 +500,7 @@ export const DATA = {
       dates: "",
       location: "Banesco & Nestlé Venezuela",
       description: "",
-      image:
-        "https://media.licdn.com/dms/image/v2/D4E0BAQExthmGmlLlnA/company-logo_200_200/B4EZmgGUAdGoAM-/0/1759327635298/banesco_banco_universal_logo?e=2147483647&v=beta&t=DjjUBDAejrmTPTHDLGX--QoM_uMq1yLS9x3x9I9Vw4s",
+      image:"/banesco-nestle-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -534,8 +528,7 @@ export const DATA = {
       dates: "",
       location: "Meta Blueprint",
       description: "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4E0BAQFdNatYGiBelg/company-logo_200_200/company-logo_200_200/0/1636138754252/facebook_logo?e=2147483647&v=beta&t=AvNtuf0xdJHNOmiW3VQbuCSF_caX_S2PBz8PrmuVzIE",
+      image:"/meta-blueprint-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -549,8 +542,7 @@ export const DATA = {
       dates: "",
       location: "Meta Blueprint",
       description: "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4E0BAQFdNatYGiBelg/company-logo_200_200/company-logo_200_200/0/1636138754252/facebook_logo?e=2147483647&v=beta&t=AvNtuf0xdJHNOmiW3VQbuCSF_caX_S2PBz8PrmuVzIE",
+      image:"/meta-blueprint-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -564,8 +556,7 @@ export const DATA = {
       dates: "",
       location: "Meta Blueprint",
       description: "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4E0BAQFdNatYGiBelg/company-logo_200_200/company-logo_200_200/0/1636138754252/facebook_logo?e=2147483647&v=beta&t=AvNtuf0xdJHNOmiW3VQbuCSF_caX_S2PBz8PrmuVzIE",
+      image:"/meta-blueprint-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -580,8 +571,7 @@ export const DATA = {
       location: "DRIM",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/D560BAQH2wnxmEi_5xw/company-logo_200_200/company-logo_200_200/0/1716271170252/drim_platform_logo?e=2147483647&v=beta&t=5XTxoHAY_WhdsZBOFsrji3_KQGC9ZXB9FaiKYhLoWDc",
+      image:"/drim-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -596,8 +586,7 @@ export const DATA = {
       location: "Google Digital Garage",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4D0BAQHiNSL4Or29cg/company-logo_200_200/company-logo_200_200/0/1631311446380?e=2147483647&v=beta&t=fnMgfquTmN5LLPDz_pQ3ABlHsrgISwU9CQS35ol7QpE",
+      image:"/google-logo.webp",
       links: [
         {
           title: "Certificado",
@@ -612,8 +601,7 @@ export const DATA = {
       location: "Google Digital Garage",
       description:
         "",
-      image:
-        "https://media.licdn.com/dms/image/v2/C4D0BAQHiNSL4Or29cg/company-logo_200_200/company-logo_200_200/0/1631311446380?e=2147483647&v=beta&t=fnMgfquTmN5LLPDz_pQ3ABlHsrgISwU9CQS35ol7QpE",
+      image:"/google-logo.webp",
       links: [
         {
           title: "Certificado",
