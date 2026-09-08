@@ -301,6 +301,62 @@ export const DATA = {
   ],
   certificados: [
     {
+      title: "Conversion Optimization Certification Exam",
+      dates: "",
+      location: "Google",
+      description: "",
+      image: "/google-logo.webp",
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1EOsp8gfulcnIQC6qRqvyoePgi-y61Fgn/view?usp=sharing",
+        },
+      ],
+    },
+    {
+      title: "Curso de SEO internacional",
+      dates: "",
+      location: "Semrush Academy",
+      description: "",
+      image: "/semrush-logo.webp",
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1xUxgrqQKUaFAJqNdndOiUIFdA1lg7bwh/view?usp=sharing",
+        },
+      ],
+    },
+    {
+      title: "Fundamentos de marketing de contenidos con Fernando Angulo",
+      dates: "",
+      location: "Semrush Academy",
+      description: "",
+      image: "/semrush-logo.webp",
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1tBFj10eCy0AOy7yhk_lQBe_IFghwGSP-/view?usp=sharing",
+        },
+      ],
+    },
+    {
+      title: "Cómo crear una web para pequeñas empresas con Wes McDowell",
+      dates: "",
+      location: "Semrush Academy",
+      description: "",
+      image: "/semrush-logo.webp",
+      links: [
+        {
+          title: "Certificado",
+          icon: <Icons.googleDrive className="h-4 w-4" />,
+          href: "https://drive.google.com/file/d/1DMMK1MApogGFBxTFYTZdhNlhQfuM0fVC/view?usp=sharing",
+        },
+      ],
+    },
+    {
       title: "La IA desbloqueada: agentes y Skills",
       dates: "",
       location: "Binance Academy",
