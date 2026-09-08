@@ -124,7 +124,7 @@ export const DATA = {
       badges: [],
       location: "Remoto",
       title: "Paid Media Specialist",
-      logoUrl: "",
+      logoUrl: "/Latam-logo.webp",
       start: "Mayo 2026",
       end: "Septiembre 2026",
       description:
