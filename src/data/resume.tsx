@@ -4,7 +4,7 @@ import { Github, HomeIcon, NotebookIcon } from "lucide-react";
 export const DATA = {
   name: "Rafael Licón",
   initials: "RL",
-  url: "https://rafael.developer-ve.com",
+  url: "https://rafael.licongrowthpartners.com",
   location: "Maracay, Aragua",
   locationLink: "https://maps.app.goo.gl/enHsUAe3czvwz8oL8",
   title: "Rafael Licón | Growth Marketing, Paid Media y Automatización CRM",
