@@ -24,7 +24,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: DATA.title,
     description: DATA.description,
-    images: [{ url: DATA.avatarUrl, width: 512, height: 512, alt: DATA.name }],
     url: DATA.url,
     siteName: `${DATA.name}`,
     locale: "es_VE",
@@ -44,8 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     title: DATA.title,
     description: DATA.description,
-    images: [DATA.avatarUrl],
-    card: "summary_large_image",
+    card: "summary",
   },
   verification: {
     google: "",
