@@ -135,7 +135,7 @@ export const DATA = {
       badges: [],
       location: "Atlanta, GA (Remoto)",
       title: "Soporte Administrativo de Reclutamiento | Operaciones, CRM y Automatización",
-      logoUrl: "",
+      logoUrl: "/RisingStaff-logo.png",
       start: "Noviembre 2026",
       end: "Actualmente",
       description:
