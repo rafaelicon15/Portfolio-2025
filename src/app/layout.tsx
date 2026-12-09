@@ -15,16 +15,19 @@ const fontSans = FontSans({
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
-    default: DATA.name,
+    default: DATA.title,
     template: `%s | ${DATA.name}`,
   },
   description: DATA.description,
+  keywords: [...DATA.keywords],
+  authors: [{ name: DATA.name, url: DATA.url }],
   openGraph: {
-    title: `${DATA.name}`,
+    title: DATA.title,
     description: DATA.description,
+    images: [{ url: DATA.avatarUrl, width: 512, height: 512, alt: DATA.name }],
     url: DATA.url,
     siteName: `${DATA.name}`,
-    locale: "en_US",
+    locale: "es_VE",
     type: "website",
   },
   robots: {
@@ -39,7 +42,9 @@ export const metadata: Metadata = {
     },
   },
   twitter: {
-    title: `${DATA.name}`,
+    title: DATA.title,
+    description: DATA.description,
+    images: [DATA.avatarUrl],
     card: "summary_large_image",
   },
   verification: {
@@ -54,7 +59,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="es" suppressHydrationWarning>
       <body
         className={cn(
           "min-h-screen bg-background font-sans antialiased max-w-2xl mx-auto py-12 sm:py-24 px-6",
