@@ -126,12 +126,12 @@ export const DATA = {
         "Migración del seguimiento operativo desde Google Sheets, Wix y Quo hacia GoHighLevel, corrigiendo duplicados y postulaciones sin asignar en el CRM. Diseño, prueba y documentación de automatizaciones en Google Workspace y n8n para la entrada de postulaciones (incluida Meta), formularios, expedientes y reportes operativos diarios y semanales.",
     },
     {
-      company: "Agencia de marketing digital",
+      company: "The Websell",
       href: "#",
       badges: [],
       location: "Remoto",
       title: "Consultor externo de Performance Marketing",
-      logoUrl: "",
+      logoUrl: "/Websell-logo.webp",
       start: "Junio 2026",
       end: "Actualmente",
       description:
@@ -150,24 +150,24 @@ export const DATA = {
         "Planificación, ejecución y optimización de campañas de paid media orientadas a captación y crecimiento. Auditoría del flujo completo del CRM identificando los puntos de fricción del recorrido del lead, y de la integración de herramientas de IA en la atención de nuevos leads. Estandarización de las plantillas de WhatsApp del equipo comercial para acelerar el primer contacto. Auditorías de contenido orgánico y de la competencia para detectar brechas de posicionamiento, con entrega de la guía de contenido al equipo de diseño.",
     },
     {
-      company: "Consultora de asuntos públicos",
+      company: "Cohen & Aguirre Lobby Solutions",
       href: "#",
       badges: [],
       location: "Madrid, España (Remoto)",
       title: "Especialista en CRO y Marketing",
-      logoUrl: "",
+      logoUrl: "/CohenAguirre-logo.webp",
       start: "Diciembre 2025",
       end: "Actualmente",
       description:
         "Lidero la optimización de conversión (CRO) y la analítica del comportamiento del usuario y embudos de venta. Implemento automatización de flujos de trabajo mediante agentes autónomos para auditorías SEO y reportes de marketing. Desarrollo y prototipo landing pages de alta conversión, y diseño y testeo embudos de venta (pruebas A/B) para maximizar el retorno de inversión.",
     },
     {
-      company: "Agencia de marketing digital",
+      company: "The Websell",
       href: "#",
       badges: [],
       location: "Maracay, Aragua",
       title: "Performance Marketing Manager | Paid Media Specialist (Meta & Google Ads)",
-      logoUrl: "",
+      logoUrl: "/Websell-logo.webp",
       start: "Abril 2025",
       end: "Junio 2026",
       description:
