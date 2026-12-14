@@ -294,6 +294,31 @@ export const DATA = {
       video: "",
     },
     {
+      title: "CIM Fútbol, portal de torneo deportivo",
+      href: "https://cim-futbol.vercel.app",
+      dates: "2026",
+      active: true,
+      description:
+        "Demo académica para un club deportivo de Maracay, no afiliada y con datos ficticios. Portal del torneo con próximo partido y cuenta atrás, resultados, clasificación con forma, goleadores, sanciones, noticias y reporte imprimible. Incluye una mesa de control privada con 4 roles (administrador, comisión, entrenador y delegado), sesión con usuario y clave, y un botón para publicar los cambios en el portal.",
+      technologies: [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Supabase (Postgres, Auth, RLS)",
+        "Edge Functions",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://cim-futbol.vercel.app",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/CIM-Futbol.jpg",
+      video: "",
+    },
+    {
       title: "Sistema de Gestión de Inventarios",
       href: "https://script.google.com/macros/s/AKfycbxbbL0NKRWzF-q4TY2mYg1KYvMgrJAvBI_wTGH6KKnUPvnjF6EgAiqCjQhup46j_x_R/exec",
       dates: "2025",
