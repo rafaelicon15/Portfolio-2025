@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Flujos en GoHighLevel | Rafael Licón</title>
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2937;background:#f8fafc;line-height:1.6}
+  main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+  h1{font-size:1.8rem;margin:0 0 4px}
+  h2{font-size:1.3rem;margin:40px 0 8px;border-top:1px solid #e5e7eb;padding-top:28px}
+  .sub{color:#6b7280;margin:0 0 20px}
+  dl{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:12px 0 16px}
+  dt{font-weight:600}
+  dd{margin:0}
+  figure{margin:16px 0;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:12px}
+  figure img{max-width:100%;height:auto;display:block;margin:0 auto}
+  figcaption{font-size:.9rem;color:#6b7280;margin-top:8px;text-align:center}
+  .note{font-size:.9rem;color:#6b7280;background:#fff;border-left:3px solid #2563eb;padding:10px 14px}
+  a{color:#2563eb}
+  @media(max-width:600px){dl{grid-template-columns:1fr}dt{margin-top:8px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Flujos que construí en GoHighLevel</h1>
+<p class="sub">Rafael Licón · Automatización de marketing · <a href="https://rafael.licongrowthpartners.com">rafael.licongrowthpartners.com</a></p>
+<p class="note">Subcuenta real de una agencia de seguros. Las capturas no muestran datos de clientes: se ocultaron nombres, teléfonos y el nombre de la agencia.</p>
+
+<h2>1. Salida inmediata por Perdido o Abandonado</h2>
+<dl>
+  <dt>Qué lo activa</dt><dd>La oportunidad pasa a estado "Perdido" o "Abandonado", o el contacto recibe la etiqueta <code>perdido_abandonado</code>.</dd>
+  <dt>Qué hace</dt><dd>Retira al contacto de los flujos de seguimiento comercial. No envía mensajes.</dd>
+  <dt>Cuándo se detiene</dt><dd>Termina justo después del retiro.</dd>
+  <dt>Resultado verificado</dt><dd>Se etiquetaron los contactos históricos perdidos o abandonados. La cola activa del seguimiento de 12 meses bajó de unos 26.700 a unos 1.300 contactos, y no quedó ninguno etiquetado esperando un mensaje.</dd>
+</dl>
+<figure>
+  <img src="01_flujo_salida_inmediata.png" alt="Flujo de salida inmediata en GoHighLevel: tres disparadores y acción de retiro de los seguimientos">
+  <figcaption>Disparadores por estado y por etiqueta, retiro de los seguimientos y fin.</figcaption>
+</figure>
+
+<h2>2. Seguimiento mensual de 12 meses para leads nuevos</h2>
+<dl>
+  <dt>Qué lo activa</dt><dd>Puntuación de interacción del contacto por debajo de 20, o una etiqueta de seguimiento.</dd>
+  <dt>Qué envía</dt><dd>Un mensaje de WhatsApp al mes, con una plantilla aprobada por Meta, durante 12 meses.</dd>
+  <dt>Cuándo se detiene</dt><dd>Después de cada espera de 30 días revisa si la oportunidad quedó "Perdida" o "Abandonada". Si es así, termina. También termina al cumplir los 12 meses o cuando el flujo 1 lo retira.</dd>
+  <dt>Resultado verificado</dt><dd>Envíos mensuales registrados en el historial del flujo.</dd>
+</dl>
+<figure>
+  <img src="02_flujo_seguimiento_12m_detalle.png" alt="Flujo de seguimiento de 12 meses: espera de 30 días, condición de oportunidad y envío por WhatsApp">
+  <figcaption>Espera de 30 días, condición de salida y envío por WhatsApp del mes 1.</figcaption>
+</figure>
+<figure>
+  <img src="03_flujo_seguimiento_whatsapp_texto.png" alt="Plantilla de WhatsApp del mes 1 dentro del flujo">
+  <figcaption>Plantilla de WhatsApp del mes 1. El nombre de la agencia está difuminado.</figcaption>
+</figure>
+</main>
+</body>
+</html>
