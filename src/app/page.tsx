@@ -28,19 +28,66 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              <div className="flex flex-wrap gap-3 pt-3">
+                <Link
+                  href={DATA.contact.social.Whatsapp.url}
+                  target="_blank"
+                  className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90"
+                >
+                  Hablemos de tu proyecto
+                </Link>
+                <Link
+                  href="#casos"
+                  className="rounded-md border px-4 py-2 text-sm font-medium hover:bg-muted"
+                >
+                  Ver casos de trabajo
+                </Link>
+              </div>
             </div>
           </div>
         </div>
       </section>
       <section id="about">
         <BlurFade delay={BLUR_FADE_DELAY * 3}>
-          <h2 className="text-xl font-bold">Sobre Mi</h2>
+          <h2 className="text-xl font-bold">Sobre mí</h2>
         </BlurFade>
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
           <Markdown className="prose max-w-full text-pretty font-sans text-sm text-muted-foreground dark:prose-invert">
             {DATA.summary}
           </Markdown>
         </BlurFade>
+      </section>
+      <section id="casos" className="scroll-mt-8">
+        <div className="flex min-h-0 flex-col gap-y-3">
+          <BlurFade delay={BLUR_FADE_DELAY * 5}>
+            <h2 className="text-xl font-bold">Casos de trabajo</h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Cómo conecto campañas, CRM y automatización en operaciones reales.
+            </p>
+          </BlurFade>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {DATA.caseStudies.map((item, id) => (
+              <BlurFade key={item.title} delay={BLUR_FADE_DELAY * 6 + id * 0.05}>
+                <article className="h-full rounded-xl border p-4">
+                  <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                    {item.label}
+                  </p>
+                  <h3 className="text-base font-semibold">{item.title}</h3>
+                  <div className="mt-3 space-y-3 text-sm text-muted-foreground">
+                    <p><strong className="text-foreground">Reto:</strong> {item.challenge}</p>
+                    <p><strong className="text-foreground">Trabajo:</strong> {item.work}</p>
+                    <p><strong className="text-foreground">Resultado:</strong> {item.outcome}</p>
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-1">
+                    {item.tags.map((tag) => (
+                      <Badge variant="secondary" key={tag}>{tag}</Badge>
+                    ))}
+                  </div>
+                </article>
+              </BlurFade>
+            ))}
+          </div>
+        </div>
       </section>
       <section id="work">
         <div className="flex min-h-0 flex-col gap-y-3">
@@ -49,11 +96,10 @@ export default function Page() {
           </BlurFade>
           {DATA.work.map((work, id) => (
             <BlurFade
-              key={work.company}
+              key={work.company + work.start}
               delay={BLUR_FADE_DELAY * 6 + id * 0.05}
             >
               <ResumeCard
-                key={work.company}
                 logoUrl={work.logoUrl}
                 altText={work.company}
                 title={work.company}
@@ -127,10 +173,10 @@ export default function Page() {
                   Mis Proyectos
                 </div>
                 <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-                  Mira mis últimos trabajos
+                  Proyectos web y de sistemas
                 </h2>
                 <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                  He trabajado en multiples proyectos a lo largo de mi carrera, aquí dejo mís favoritos.
+                  También diseño y desarrollo sitios, tiendas y herramientas para resolver necesidades operativas.
                 </p>
               </div>
             </div>

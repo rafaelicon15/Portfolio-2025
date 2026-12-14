@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   description: DATA.description,
   keywords: [...DATA.keywords],
   authors: [{ name: DATA.name, url: DATA.url }],
+  alternates: { canonical: "/" },
   openGraph: {
     title: DATA.title,
     description: DATA.description,
@@ -28,6 +29,14 @@ export const metadata: Metadata = {
     siteName: `${DATA.name}`,
     locale: "es_VE",
     type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: DATA.title,
+      },
+    ],
   },
   robots: {
     index: true,
@@ -43,12 +52,28 @@ export const metadata: Metadata = {
   twitter: {
     title: DATA.title,
     description: DATA.description,
-    card: "summary",
+    card: "summary_large_image",
+    images: ["/og-image.png"],
   },
-  verification: {
-    google: "",
-    yandex: "",
+};
+
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: DATA.name,
+  url: DATA.url,
+  jobTitle: "Growth Marketing y Marketing Operations",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Maracay",
+    addressCountry: "VE",
   },
+  knowsAbout: [...DATA.skills],
+  sameAs: [
+    DATA.contact.social.LinkedIn.url,
+    DATA.contact.social.Github.url,
+    DATA.contact.social.X.url,
+  ],
 };
 
 export default function RootLayout({
@@ -64,6 +89,10 @@ export default function RootLayout({
           fontSans.variable
         )}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider attribute="class" defaultTheme="light">
           <TooltipProvider delayDuration={0}>
             {children}
