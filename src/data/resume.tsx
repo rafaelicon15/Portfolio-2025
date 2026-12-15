@@ -123,7 +123,7 @@ export const DATA = {
       start: "Noviembre 2026",
       end: "Actualmente",
       description:
-        "Migración del seguimiento operativo desde Google Sheets, Wix y Quo hacia GoHighLevel, corrigiendo duplicados y postulaciones sin asignar en el CRM. Diseño, prueba y documentación de automatizaciones en Google Workspace y n8n para la entrada de postulaciones (incluida Meta), formularios, expedientes y reportes operativos diarios y semanales.",
+        "Automatización del seguimiento de candidatos en Google Sheets con Apps Script: archivo automático de CV por puesto, validación de altas desde formularios y avisos por correo de las verificaciones de antecedentes pendientes. Los duplicados quedan para revisión humana. Reportes operativos diarios y semanales.",
     },
     {
       company: "The Websell",
